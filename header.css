@@ -1,0 +1,128 @@
+.header-top {
+  background: #2f3e46;
+  color: white;
+  padding: 14px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #8fb6c9;
+}
+
+.top-right a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;   /* vertical alignment */
+  gap: 10px;             /* spacing between items */
+  white-space: nowrap;   /* prevents wrapping */
+}
+
+
+/* .header-bottom {
+  background: #cfe0e8;
+  padding: 16px 50px;
+  display: flex;
+  justify-content: space-between;
+} */
+
+.header-bottom {
+  background: #cfe0e8;
+  min-height: 72px;              /* 👈 gives breathing space */
+  padding: 0 50px;               /* remove vertical padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;           /* 👈 vertical centering */
+}
+
+
+.main-nav a {
+  margin-right: 22px;
+  text-decoration: none;
+  color: #2f3e46;
+}
+
+.therapist-box {
+  background: #eef5f7;
+  padding: 8px 14px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.therapist-box button {
+  border: none;
+  background: #7da6b8;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+
+/* PROFILE CIRCLE
+.profile-circle {
+  width: 36px;
+  height: 36px;
+  background: #8fb6c9;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 20px;
+} */
+
+
+
+.profile-circle {
+  width: 36px;
+  height: 36px;
+  background: #8fb6c9;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  flex-shrink: 0;        /* 👈 prevents shrinking */
+}
+
+
+.profile-circle:hover {
+  background: #7da6b8;
+  transition: background 0.3s ease;
+}
+
+
+/* RIGHT ACTIONS LAYOUT FIX */
+.right-actions {
+  display: flex;          /* side by side */
+  align-items: center;
+  gap: 16px;              /* spacing between boxes */
+}
+
+/* Therapist box spacing */
+.therapist-box {
+  background: #eef5f7;
+  padding: 8px 14px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;              /* space between text & arrow */
+}

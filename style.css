@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+}
+
+/* Navbar */
+.hospital-nav {
+  background: #0d47a1;
+  color: white;
+  padding: 14px 20px;
+}
+
+nav h1 {
+  margin: 0;
+}
+
+nav p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  height: calc(100vh - 72px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 330px;
+  background: white;
+  padding: 15px;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+/* Hospital Card */
+.hospital-card {
+  background: #f9fbff;
+  border: 1px solid #e3eafc;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.hospital-card:hover {
+  background: #e3f2fd;
+}
+
+.hospital-card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.hospital-card p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* Map */
+#map {
+  flex: 1;
+}
+
+
+
+/* Search input styling */
+.sidebar input[type="text"],
+.sidebar input {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+
+  border: 1px solid #cfd8dc;
+  border-radius: 10px;      /* 🔥 curved edges */
+
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+/* Focus effect (optional but professional) */
+.sidebar input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.15);
+}
+

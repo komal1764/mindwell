@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hospital Finder</title>
+    <link rel="icon" href="favicon.ico" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css"
+/>
+  <link rel="stylesheet" href="header.css" />
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="footer.css" />
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+
+
+
+<div class="container">
+  <div class="sidebar">
+    <h2>Nearby Hospitals</h2>
+    <div id="hospitalList">Detecting location…</div>
+  </div>
+  <div id="map"></div>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h2>MindWell<span>.org</span></h2>
+      <p>
+        Supporting mental wellness through calm guidance, 
+        daily care, and evidence-based tools.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="#">Health & Wellness</a>
+      <a href="#">Stress Level Detection</a>
+      <a href="#">Daily Calm Streak</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Support</h4>
+      
+    </div>
+
+    <div class="footer-links">
+      <h4>About</h4>
+      <a href="#">About Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MindWell.org · Designed with care for mental wellness</p>
+  </div>
+</footer>
+
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- 4️⃣ Routing Machine (DEPENDS ON Leaflet) -->
+<script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+
+<!-- 5️⃣ Your JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
